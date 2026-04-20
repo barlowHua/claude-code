@@ -70,6 +70,7 @@ flowchart TD
   G --> L["services/mcp/*<br/>MCP 连接 / 资源 / 工具"]
 
   E --> M["state/AppStateStore.ts<br/>会话与 UI 状态"]
+  
 ```
 
 ## 4. 启动链路
