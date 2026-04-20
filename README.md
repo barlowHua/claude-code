@@ -98,6 +98,8 @@ src/
 
 ## Architecture Summary
 
+For a Chinese, code-verified, and more detailed architecture study note, see [docs/architecture.zh-CN.md](docs/architecture.zh-CN.md).
+
 ### 1. Tool System (`src/tools/`)
 
 Every tool Claude Code can invoke is implemented as a self-contained module. Each tool defines its input schema, permission model, and execution logic.
